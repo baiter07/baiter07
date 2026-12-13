@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="284" viewBox="0 0 1200 284" role="img" aria-labelledby="title">
-  <title id="title">baiter07 · UI design and frontend</title>
+  <title id="title">Arguts · UI design and frontend</title>
   <defs>
     <linearGradient id="background" x2="1" y2=".3">
       <stop stop-color="#151522"/>
@@ -14,7 +14,7 @@
     <rect width="1200" height="284" fill="url(#background)"/>
     <rect x="588" width="612" height="284" fill="url(#grid)"/>
     <g font-family="Arial, Helvetica, sans-serif">
-      <text x="60" y="146" font-size="113" letter-spacing="-6" font-weight="700" fill="#F8F8FF">baiter07<tspan fill="#F7A9EB">.</tspan></text>
+      <text x="60" y="146" font-size="124" letter-spacing="-6" font-weight="700" fill="#F8F8FF">Arguts<tspan fill="#F7A9EB">.</tspan></text>
       <text x="65" y="220" font-size="39" font-weight="400" letter-spacing="-.6" fill="#CBCBFA">UI design &amp; frontend</text>
     </g>
     <path d="M529 312C647 295 623 90 756 99S965 302 1114 70Q1163 -12 1255 -12" fill="none" stroke="#9486FF" stroke-width="5"/>

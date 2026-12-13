@@ -1,4 +1,4 @@
-![baiter07 · UI design and frontend](./header.svg)
+![Arguts · UI design and frontend](./header.svg)
 
 I'm a programming student looking for an **internship in UI design or frontend development**. I design interfaces and help build them with Angular and TypeScript.
 
